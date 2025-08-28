@@ -1,0 +1,9 @@
+pandas
+SQLAlchemy
+PyMySQL
+user-agents
+geoip2
+streamlit
+scikit-learn
+matplotlib
+python-dotenv

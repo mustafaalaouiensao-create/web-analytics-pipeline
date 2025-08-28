@@ -1,0 +1,14 @@
+id;timestamp;ip;url;referrer;user_agent;navigateur;os;status_code;response_time;event_type
+abc123;25/08/2025;click;home;user01;naif;un;linux;342;true;clickklf
+abc124;26/08/2025;scroll;home;user02;kolin;deux;windows;343;false;clickklf
+abc125;27/08/2025;view;home;user03;minor;deux;linux;344;true;clickklf
+abc126;28/08/2025;click;home;user04;minor;deux;windows;345;false;clickklf
+abc127;29/08/2025;scroll;home;user05;minor;deux;linux;346;true;clickklf
+abc128;30/08/2025;view;home;user06;minor;deux;windows;347;false;clickklf
+abc129;31/08/2025;view;/product/mercedes;user07;minor;deux;linux;348;true;clickklf
+abc130;01/09/2025;view;/product/mercedes;user08;minor;deux;windows;349;false;clickklf
+abc131;02/09/2025;view;/product/mercedes;user09;minor;deux;linux;350;true;clickklf
+abc132;03/09/2025;view;/product/mercedes;user10;minor;deux;windows;351;false;clickklf
+abc133;04/09/2025;view;/product/mercedes;user11;minor;deux;linux;352;true;clickklf
+abc134;05/09/2025;view;/product/mercedes;user12;minor;deux;windows;353;false;clickklf
+abc135;06/09/2025;view;/product/mercedes;user13;minor;deux;linux;354;true;clickklf
